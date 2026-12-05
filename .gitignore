@@ -1,1 +1,5 @@
 board-dump/
+.env
+.venv/
+__pycache__/
+*.pyc
